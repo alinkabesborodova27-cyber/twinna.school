@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>twinna.school — англійська онлайн, старт у січні</title>
+<meta name="description" content="Онлайн-заняття з англійської з тічеркою twinna: Solo, Pair і Career flight. Безкоштовне пробне заняття 30 хвилин, старт навчання в січні 2027.">
+<meta property="og:title" content="Знову записуєш «вивчити англійську» у плани на 2027?">
+<meta property="og:description" content="Безкоштовне пробне заняття 30 хв. Старт навчання в січні.">
+<meta property="og:image" content="770f1b16df504b317b80147dacc1eaab.jpg">
+<link rel="icon" href="48062955a97733f5de325d669fac9e58.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F2E0}
+a{color:#5B0015}a:hover{color:#3A000D}
+.paper{background-color:#F7F2E0;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,#C6DDFF 31px,#C6DDFF 32px)}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.hand{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:#5B0015;color:#FFFFFF;font-weight:600;text-decoration:none;font-size:15px;box-shadow:3px 3px 0 #C6DDFF;transition:transform .15s}
+.btn:hover{color:#FFFFFF;transform:translate(-2px,-2px);box-shadow:5px 5px 0 #C6DDFF}
+.btn2{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:999px;border:2px solid #5B0015;color:#5B0015;font-weight:600;text-decoration:none;font-size:15px}
+.tab{border:0;cursor:pointer;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:.04em;border-radius:14px 14px 0 0;min-width:72px;padding:0 20px;white-space:nowrap;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.tape{position:absolute;width:110px;height:28px;background:rgba(198,221,255,.8)}
+.mcta{display:none}
+@media (max-width:720px){.nav,.wave{display:none!important}.mcta{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:20}}
+.learnrow{display:grid;grid-template-columns:1.7fr 1fr;grid-template-areas:"map cab" "btn cab";column-gap:40px}.lr-map{grid-area:map}.lr-cab{grid-area:cab}.lr-btn{grid-area:btn}
+.trialgrid{display:grid;grid-template-columns:1fr 1.25fr;grid-template-areas:"text form" "alt form";column-gap:48px;row-gap:24px;align-items:start}.tg-text{grid-area:text}.tg-alt{grid-area:alt}.tg-form{grid-area:form}
+.vline,.vbfly,.vdot{display:none}
+@media (max-width:720px){.learnrow{grid-template-columns:1fr;grid-template-areas:"map" "cab" "btn";row-gap:32px}.lr-btn{margin-top:0!important}.cabinet{max-width:220px!important}.trialgrid{grid-template-columns:1fr;grid-template-areas:"text" "form" "alt"}.steps{padding-left:40px;grid-template-columns:1fr!important;gap:16px!important}.vline{display:block;position:absolute;left:13px;top:10px;bottom:10px;border-left:2px dashed #5B0015}.vdot{display:block;position:absolute;left:-35px;top:26px;width:14px;height:14px;border-radius:50%;background:#5B0015;box-shadow:0 0 0 4px #F7F2E0}.vbfly{display:block;position:absolute;left:-8px;top:2px;width:46px;transform:rotate(14deg);z-index:2}}
+</style>
+<style>.burger{display:none;width:44px;height:44px;border:0;background:transparent;cursor:pointer;align-items:center;justify-content:center}
+.mobmenu{display:none}
+@media (max-width:720px){.burger{display:flex}.mobmenu{display:flex;flex-direction:column;gap:4px;padding:8px 20px 18px;border-top:1.5px dashed rgba(91,0,21,.25);background:#F7F2E0}.mobmenu a{color:#5B0015;text-decoration:none;font-weight:600;font-size:16px;padding:10px 0}.mobmenu a.btn{color:#FFFFFF;margin-top:8px;padding:0 20px}.mcta{bottom:72px!important}.vbfly{top:15px!important;left:-9px!important}}
+</style>
+<style>#trial .tg-form{padding:32px 28px!important}
+#trial .tg-form .serif{font-size:30px!important;line-height:32px!important}
+#trial .tg-form .serif+div{line-height:32px!important;margin:0!important}
+#trial .tg-form .serif+div+div{gap:0!important}
+#trial .tg-form label{gap:0!important;line-height:32px!important}
+#trial .tg-form label input{height:48px!important;min-height:48px!important;margin-bottom:16px!important}
+#trial .tg-form fieldset{margin:0!important}
+#trial .tg-form legend{line-height:32px!important;margin:0!important;padding:0!important}
+#trial .tg-form fieldset>div{gap:6px 6px!important;padding-bottom:6px!important}
+#trial .tg-form fieldset button{height:26px!important;min-height:26px!important;padding:0 10px!important;font-size:12px!important;border-width:1px!important}
+#trial .tg-form .btn{height:48px!important;min-height:48px!important;margin:16px 0 0!important}
+#trial .tg-form [role=alert]{line-height:32px!important}
+#plans .paper{padding:32px 36px 32px 64px!important}
+#plans .paper .serif{line-height:64px!important}
+#plans .paper .serif+div{gap:0!important;margin-top:0!important;line-height:32px!important}
+#plans .paper .serif+div>div[style*="background: #C6DDFF"]{padding:0 12px!important}
+#trial .tg-form fieldset:nth-of-type(1)>div,#trial .tg-form fieldset:nth-of-type(2)>div{flex-wrap:nowrap!important}
+@media (max-width:720px){#trial .tg-form{padding:32px 12px!important;transform:none!important}#trial .tg-form fieldset button{font-size:11px!important;padding:0 6px!important;white-space:nowrap}#trial .tg-form fieldset>div{column-gap:4px!important}}
+@media (max-width:379px){#trial .tg-form fieldset:nth-of-type(1)>div,#trial .tg-form fieldset:nth-of-type(2)>div{flex-wrap:wrap!important}#plans .paper{padding:32px 16px 32px 44px!important}}
+</style>
+
+<style>html{scroll-behavior:smooth}body{overflow-x:hidden}.mcta{transition:opacity .25s}body.at-trial .mcta{opacity:0!important;pointer-events:none!important}
+@media (max-width:720px){
+#app p,#app div,#app span,#app h1,#app h2,#app label,#app figure{max-width:100%!important}
+#app [style*="width: 691px"],#app [style*="width: 547px"],#app [style*="width: 557px"],#app [style*="width: 413px"],#app [style*="width: 297px"]{width:auto!important}
+#app section>div[style*="max-width"]{padding:48px 18px!important}
+#app h1{font-size:32px!important;line-height:1.1!important}
+#app h2{font-size:28px!important;line-height:1.12!important;margin-bottom:18px!important}
+#app .hand{font-size:19px!important}
+#app p{font-size:14px!important}
+#app .btn{font-size:14px!important;min-height:46px!important;padding:0 22px!important}
+#app .btn2{font-size:14px!important;min-height:44px!important;padding:0 20px!important}
+header>div>.btn{display:none!important}
+footer{height:auto!important}footer>div{padding:32px 20px 150px!important}
+#top>div:first-child{left:14px!important}
+#app #top>div[style*="max-width"]{padding:36px 18px 48px 34px!important;gap:20px!important}
+#top [style*="width: 320px; height: 420px"]{transform:rotate(2deg) scale(.6)!important;margin:-80px 0 -90px!important}
+
+#plans .serif[style*="font-size: 36px"]{font-size:26px!important}
+#plans [style*="font-size: 17px"]{font-size:14px!important}
+#learning .serif[style*="font-size: 32px"]{font-size:24px!important}
+#learning figure{padding:8px!important}
+#formats>div[style*="max-width"]{padding:32px 14px!important}
+#formats svg[width="90"]{width:54px;height:36px}
+#formats .tab,#prices .tab{padding:0 10px!important;font-size:11px!important;min-height:36px!important;min-width:0!important}
+#formats [style*="border-radius: 0 20px 20px 20px"]{padding:10px 8px 12px!important}
+#formats [style*="padding: 40px 40px 36px"]{padding:16px 14px 16px!important;transform:none!important}
+#formats .serif[style*="font-size: 52px"]{font-size:28px!important}
+#formats [style*="height: 4px"]{margin:8px 0 10px!important}
+#formats [style*="letter-spacing: .06em"]{font-size:11px!important}
+#formats [style*="font-size: 16px; line-height: 1.7"]{font-size:12.5px!important;line-height:1.45!important;margin-top:4px!important}
+#formats .hand{font-size:17px!important;margin-bottom:4px!important}
+#formats [style*="font-size: 15px"]{font-size:12.5px!important;line-height:1.4!important;margin-bottom:5px!important}
+#formats [style*="width: 20px; height: 20px"]{width:15px!important;height:15px!important;font-size:10px!important}
+#formats [style*="gap: 36px; margin-top: 32px"]{gap:10px!important;margin-top:12px!important}
+#formats [style*="margin-top: 28px"]{margin-top:10px!important}
+#formats svg[width="34"]{width:22px;height:46px;top:-14px!important}
+#prices>div[style*="max-width"]{padding:32px 14px!important}
+#prices [style*="border-radius: 0 20px 20px 20px"]{padding:16px 10px 16px!important}
+#prices .serif[style*="font-size: 56px"]{font-size:30px!important}
+#prices [style*="min-height: 48px"]{min-height:32px!important;margin-top:8px!important;font-size:12px!important;padding:0 16px!important}
+#prices [style*="margin: 28px 0 0"]{margin-top:12px!important;padding:6px!important}
+#prices [style*="grid-template-columns: 1.3fr 1fr 1fr"]{padding:8px 10px!important;font-size:14px!important}
+#prices [style*="font-size: 12px; font-weight: 600"]{font-size:10px!important}
+#prices [style*="font-size: 14px; line-height: 1.6"]{font-size:12px!important;margin-top:8px!important}
+#prices [style*="margin-top: 28px"]{margin-top:12px!important}
+.steps [style*="padding: 24px"]{padding:14px 16px!important}
+.steps .serif[style*="width: 48px"]{width:34px!important;height:34px!important;font-size:20px!important}
+.steps .serif[style*="font-size: 24px"]{font-size:19px!important;margin:8px 0 4px!important}
+
+
+
+
+#reviews [style*="flex: 0 0 320px"]{flex-basis:260px!important}
+#app .cabinet{max-width:220px!important;margin:0 auto!important}
+#reviews h2{margin-bottom:34px!important}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+
+<div style="font-family: 'Montserrat', sans-serif; color: #5B0015; min-height: 100%">
+
+<header style="position: sticky; top: 0; z-index: 10; background: #F7F2E0; border-bottom: 1.5px dashed rgba(91,0,21,.35)">
+<div style="max-width: 1120px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" class="serif" style="font-size: 34px; font-weight: 700; color: #5B0015; text-decoration: none">twinna</a>
+<nav class="nav" style="display: flex; gap: 22px; font-size: 14px; font-weight: 600"><br><a href="#learning" style="color: rgb(91, 0, 21); text-decoration: none">Навчання</a><a href="#formats" style="color: rgb(91, 0, 21); text-decoration: none">Формати</a><a href="#prices" style="color: rgb(91, 0, 21); text-decoration: none">Ціни</a><a href="#reviews" style="color: rgb(91, 0, 21); text-decoration: none">Відгуки</a></nav>
+<a href="#trial" class="btn" style="min-height: 44px; padding: 0 20px; font-size: 13px">Записатися на безкоштовне пробне</a>
+<button type="button" class="burger" aria-label="Меню" onClick="{{toggleMenu}}"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#5B0015" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h18M4 13h18M4 19h18"></path></svg></button>
+</div>
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+<nav class="mobmenu" aria-label="Меню">
+<a href="#learning" onClick="{{closeMenu}}">Навчання</a>
+<a href="#formats" onClick="{{closeMenu}}">Формати</a>
+<a href="#reviews" onClick="{{closeMenu}}">Відгуки</a>
+<a href="#prices" onClick="{{closeMenu}}">Ціни</a>
+<a href="#trial" class="btn" onClick="{{closeMenu}}">Записатися на безкоштовне пробне</a>
+</nav>
+</sc-if>
+</header>
+
+<section id="top" class="paper" style="position: relative">
+<div style="position: absolute; top: 0; bottom: 0; left: 64px; width: 2px; background: rgba(91,0,21,.3)" aria-hidden="true"></div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px 88px 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0">
+<div class="hand" style="font-size: 26px; transform: rotate(-2deg)">Dear diary, цього року все буде інакше…</div>
+<h1 class="serif" style="margin: 12px 0 20px; font-size: 60px; line-height: 1.04; font-weight: 700">Знову записуєш <span style="font-style: italic">«вивчити англійську»</span> у плани на 2027?</h1>
+<p style="margin: 0 0 28px; font-size: 18px; line-height: 1.65; max-width: 520px">Цього разу допоможемо реалізувати мрію. <br><b><br>Триває передзапис на січень</b></p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
+<a href="#trial" class="btn">Записатися на безкоштовне пробне</a>
+<a href="#formats" class="btn2">Подивитися формати</a>
+</div>
+</div>
+<div style="flex: 0 1 380px; position: relative; display: flex; justify-content: center">
+<div style="position: relative; width: 320px; height: 420px; background: #5B0015; border-radius: 8px 22px 22px 8px; box-shadow: 10px 12px 0 #C6DDFF; transform: rotate(2deg)">
+<div style="position: absolute; left: 18px; top: 0; bottom: 0; width: 3px; background: rgba(247,242,224,.35)"></div>
+<div style="position: absolute; right: 44px; top: 0; bottom: 0; width: 16px; background: #C6DDFF"></div>
+<div style="position: absolute; left: 50px; right: 80px; top: 92px; background: #FFFFFF; border-radius: 6px; padding: 18px 16px; text-align: center">
+<div class="serif" style="font-size: 34px; font-weight: 700; line-height: 1">twinna</div>
+<div class="hand" style="font-size: 22px; margin-top: 6px">my English diary</div>
+<div class="serif" style="margin-top: 10px; border-top: 1px solid #5B0015; padding-top: 8px; font-size: 40px; font-weight: 700; line-height: 1">2027</div>
+
+</div>
+<div class="hand" style="position: absolute; left: -26px; bottom: 52px; padding: 14px 16px; width: 150px; font-size: 21px; line-height: 1.1; transform: rotate(-6deg); box-shadow: 2px 3px 0 rgba(91,0,21,.25); background-color: #ffffff">Пробне заняття 30 хвилин [безкоштовно]</div>
+</div>
+<div class="tape" style="top: -12px; left: 120px; transform: rotate(-8deg)" aria-hidden="true"></div>
+<svg width="34" height="34" viewBox="0 0 24 24" style="position: absolute; top: 10px; right: 6px" aria-hidden="true"><path d="M12 0c.8 6.4 5.6 11.2 12 12-6.4.8-11.2 5.6-12 12-.8-6.4-5.6-11.2-12-12C6.4 11.2 11.2 6.4 12 0z" fill="#C6DDFF"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" style="position: absolute; top: 64px; right: -8px" aria-hidden="true"><path d="M12 0c.8 6.4 5.6 11.2 12 12-6.4.8-11.2 5.6-12 12-.8-6.4-5.6-11.2-12-12C6.4 11.2 11.2 6.4 12 0z" fill="#5B0015"></path></svg><svg width="26" height="26" viewBox="0 0 24 24" style="position: absolute; bottom: 6px; right: 24px" aria-hidden="true"><path d="M12 0c.8 6.4 5.6 11.2 12 12-6.4.8-11.2 5.6-12 12-.8-6.4-5.6-11.2-12-12C6.4 11.2 11.2 6.4 12 0z" fill="#C6DDFF"></path></svg>
+</div>
+</div>
+</section>
+
+<section id="plans" style="background: #FFFFFF; position: relative">
+<svg viewBox="0 0 1200 16" preserveAspectRatio="none" style="position: absolute; left: 0; top: -15px; width: 100%; height: 16px; z-index: 2" aria-hidden="true"><path d="M0 16 L0 5.6 L12.41358678279203 9.2 L23.572567369472715 7.9 L39.42359004007408 2.6 L57.54256177110481 2.4 L74.48089270970299 2.8 L85.93230092320482 6.7 L109.16193491795744 3.4 L122.73375835166968 8.9 L147.89710143098176 8.3 L164.24398902539426 12.7 L174.98931191527836 11.4 L189.6230604965852 3.6 L201.5077363058391 5.4 L224.56575805175962 4.0 L243.87136067035908 9.0 L259.8297213539708 8.0 L270.83434495354396 2.7 L284.1296843586532 9.5 L300.97116124936366 5.5 L320.3401510654859 7.0 L335.1364230153048 10.7 L356.3203339549779 4.7 L375.51111331911665 7.8 L399.5133132482915 10.0 L414.12031748653453 12.8 L426.00936993861393 6.6 L448.1236248116579 3.7 L465.94703441927084 2.4 L486.63848812382116 10.4 L505.8069031682593 11.6 L520.8268633738288 9.6 L540.3367814075091 8.4 L557.6360667083317 11.2 L582.7509642300587 7.2 L603.3773995176534 2.7 L624.6012718585242 9.1 L650.4908068899904 11.0 L665.0443354034968 6.2 L685.7427788576438 2.2 L703.12990343844 3.8 L715.0034361501478 2.6 L737.2951639657081 3.4 L751.2570013048587 6.3 L775.1997528908795 2.9 L792.3867513060688 8.0 L816.520892529133 11.0 L840.3446440443092 5.1 L856.9893883196964 5.9 L881.136473554868 12.5 L893.5512080475257 3.9 L907.2625179166383 4.6 L925.0219216021001 8.5 L939.2258675108767 2.0 L955.9290115288819 6.1 L974.9904711081842 12.5 L996.0383696223599 7.7 L1015.919853612906 9.4 L1026.7837399044865 11.9 L1049.2632517557838 11.6 L1072.0292216949288 6.3 L1088.412883012053 3.1 L1108.5615160630243 2.7 L1119.6390779165126 4.3 L1132.2359289208662 5.7 L1143.0771385831104 2.0 L1155.4973774995813 3.1 L1171.3151362521344 2.3 L1195.3044542901155 8.8 L1200 8 L1200 16 Z" fill="#FFFFFF"></path></svg>
+<div style="max-width: 1120px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
+<div class="paper" style="flex: 1 1 400px; min-width: 0; position: relative; padding: 40px 36px 36px 64px; transform: rotate(-1deg); box-shadow: 6px 6px 0 #C6DDFF">
+<div style="position: absolute; top: 0; bottom: 0; left: 40px; width: 2px; background: rgba(91,0,21,.3)" aria-hidden="true"></div>
+<div class="tape" style="top: -14px; left: 50%; margin-left: -55px; transform: rotate(3deg)" aria-hidden="true"></div>
+<div class="serif" style="font-size: 36px; font-weight: 700; font-style: italic; line-height: 1.1">Мої плани на рік</div>
+<div style="display: flex; flex-direction: column; gap: 10px; margin-top: 22px; font-size: 17px; line-height: 1.5">
+<div>☐ більше подорожувати</div>
+<div>☐ ходити в зал</div>
+<div><span style="text-decoration: line-through; text-decoration-thickness: 2px">☐ вивчити англійську</span> <span class="hand" style="font-size: 20px">— 2025</span></div>
+<div><span style="text-decoration: line-through; text-decoration-thickness: 2px">☐ вивчити англійську</span> <span class="hand" style="font-size: 20px">— 2026</span></div>
+<div style="align-self: flex-start; background: #C6DDFF; padding: 4px 12px; font-weight: 700; transform: rotate(-1deg); position: relative">&nbsp; &nbsp;<span>заговорити англійською в 2027, <br>разом з twinna.school</span><img src="6eb5d0909f21ae05e9b31efff177cc82.png" width="160" height="160" style="position: absolute; left: -14px; top: 0px; width: 33px; height: 33px"></div>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0">
+
+<h2 class="serif" style="margin: 4px 0 28px; font-size: 52px; line-height: 1.05; font-weight: 700">Чому раніше не виходило?</h2>
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div><div style="font-weight: 700; font-size: 16px; position: relative">Не було плану<img src="9e35f01b4c9843cc11f635a834e2e77e.png" width="160" height="160" style="position: absolute; left: 131px; top: -1px; width: 22px; height: 22px"></div><div style="font-size: 15px; line-height: 1.6; margin-top: 4px">Ми відстежуємо твій прогрес на кожному етапі та надаємо зворотний звʼязок</div></div>
+<div><div style="font-weight: 700; font-size: 16px; position: relative">Не було системи<img src="0c9342bbe77e91ba51ffa96b48b38d22.png" width="160" height="160" style="position: absolute; left: 147px; top: -2px; width: 24px; height: 24px"></div><div style="font-size: 15px; line-height: 1.6; margin-top: 4px">Ми готуємо окремі заняття з фокусом на кожний скіл та будуємо заняття навколо твого життя. Максимум speaking!!!</div></div>
+<div><div style="font-weight: 700; font-size: 16px; position: relative">Не було підтримки<img src="0c9342bbe77e91ba51ffa96b48b38d22.png" width="160" height="160" style="position: absolute; left: 169px; top: -2px; width: 24px; height: 24px"></div><div style="font-size: 15px; line-height: 1.6; margin-top: 4px; width: 547px">Ми завжди підтримуємо тебе протягом всього польоту, у нас є чіткий фідбек, карта твого прогресу та стікери за маленькі перемоги</div></div>
+</div>
+<div style="margin-top: 32px"><a href="#trial" class="btn">Хочу, щоб цього року вийшло</a></div>
+</div>
+</div>
+</section>
+
+
+
+<section id="learning" class="paper">
+<div style="max-width: 1120px; margin: 0 auto; padding: 88px 24px">
+<h2 class="serif" style="margin: 0 0 10px; font-size: 52px; line-height: 1.05; font-weight: 700">Як виглядає навчання в twinna</h2>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div style="max-width: 640px">
+<div class="serif" style="font-size: 32px; font-weight: 700; font-style: italic; line-height: 1.1">Заняття на дошках Miro</div>
+<p style="margin: 8px 0 0; font-size: 15px; line-height: 1.65; width: 691px">Кожне заняття — окрема дошка з фото, аудіо, іграми й завданнями про твоє життя. Після заняття вона залишається з тобою, тож до матеріалів легко повернутися.</p>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; padding: 32px 4px 8px; align-items: start">
+<figure style="margin: 0; position: relative; background: #FFFFFF; padding: 10px 10px 12px; transform: rotate(-1deg); box-shadow: 4px 5px 0 rgba(91,0,21,.16)">
+<div class="tape" style="top: -14px; left: 40%; transform: rotate(-3deg)" aria-hidden="true"></div>
+<img src="3a8875c906183b30759f9aa89f52e739.jpg" alt="Дошка заняття «Close friends» у Miro" style="display: block; width: 100%; height: auto">
+<figcaption style="margin-top: 8px; font-size: 13px; line-height: 1.4"><span class="hand" style="font-size: 20px">Close friends</span> · про людей у твоєму житті</figcaption>
+</figure>
+<figure style="margin: 0; position: relative; background: #FFFFFF; padding: 10px 10px 12px; transform: rotate(1deg); box-shadow: 4px 5px 0 rgba(91,0,21,.16)">
+<div class="tape" style="top: -14px; left: 40%; transform: rotate(-3deg)" aria-hidden="true"></div>
+<img src="bc6c11a319a8fc53752de350c1327970.jpg" alt="Дошка заняття «Where are they?» у Miro" style="display: block; width: 100%; height: auto">
+<figcaption style="margin-top: 8px; font-size: 13px; line-height: 1.4"><span class="hand" style="font-size: 20px">Where are they?</span> · числа, подорожі й перший блог</figcaption>
+</figure>
+<figure style="margin: 0; position: relative; background: #FFFFFF; padding: 10px 10px 12px; transform: rotate(-0.6deg); box-shadow: 4px 5px 0 rgba(91,0,21,.16)">
+<div class="tape" style="top: -14px; left: 40%; transform: rotate(-3deg)" aria-hidden="true"></div>
+<img src="e15ae5e545230856399c58c8ec6ac0b5.jpg" alt="Дошка заняття «I saw it on TV» у Miro" style="display: block; width: 100%; height: auto">
+<figcaption style="margin-top: 8px; font-size: 13px; line-height: 1.4"><span class="hand" style="font-size: 20px">I saw it on TV</span> · хобі, шоу й культурний квіз</figcaption>
+</figure>
+</div>
+
+<div class="learnrow" style="margin-top: 40px">
+<div class="lr-map" style="min-width: 0">
+<div class="serif" style="font-size: 32px; font-weight: 700; font-style: italic; line-height: 1.1">Карта прогресу</div>
+<p style="margin: 8px 0 20px; font-size: 15px; line-height: 1.65">My metamorphosis — 5 етапів від <b>Egg</b> до <b>Flight</b>. Ти бачиш, на якому етапі зараз, і збираєш стікери за маленькі перемоги у speaking, vocabulary, grammar і listening.</p>
+<div style="position: relative; background: #FFFFFF; padding: 12px; transform: rotate(-.6deg); box-shadow: 4px 5px 0 rgba(91,0,21,.16)">
+<div class="tape" style="top: -14px; left: 24px; transform: rotate(-4deg)" aria-hidden="true"></div>
+<img src="770f1b16df504b317b80147dacc1eaab.jpg" alt="Карта прогресу My metamorphosis з п'ятьма етапами від Egg до Flight" style="display: block; width: 100%; height: auto">
+</div>
+</div>
+<div class="lr-cab" style="min-width: 0">
+<div class="serif" style="font-size: 32px; font-weight: 700; font-style: italic; line-height: 1.1">Особистий кабінет</div>
+<p style="margin: 8px 0 20px; font-size: 15px; line-height: 1.65; width: 413px">Твій рівень по кожному навику і ціль. <br>Видно, як ти ростеш: наприклад, читання з A2 до B2.</p>
+<div class="cabinet" style="position: relative; max-width: 300px; background: #FFFFFF; border: 1.5px solid #5B0015; border-radius: 28px; padding: 14px; transform: rotate(1deg); box-shadow: 6px 6px 0 #C6DDFF">
+<img src="791941f1181dbdc9ffefd904078963a9.jpg" alt="Особистий кабінет: рівень за навиками і ціль C1" style="display: block; width: 100%; height: auto; border-radius: 16px">
+</div>
+</div>
+<div class="lr-btn" style="margin-top: 68px"><a href="#trial" class="btn" style="min-height: 68px; padding: 0 48px; font-size: 18px">Хочу так вчитися</a></div>
+</div>
+</div>
+</section>
+
+<section id="formats" style="background-color: #f7f2e0">
+<div style="max-width: 1000px; margin: 0 auto; padding: 88px 24px">
+<h2 class="serif" style="margin: 0 0 8px; font-size: 52px; line-height: 1.05; font-weight: 700">Формати навчання</h2>
+<div style="display: flex; justify-content: flex-end; margin: -8px 0 2px; padding-right: 8px; width: 557px">
+<svg width="90" height="58" viewBox="0 0 90 58" aria-hidden="true"><path d="M86 10C60 0 22 4 12 44" fill="none" stroke="#5B0015" stroke-width="2" stroke-linecap="round"></path><path d="M4 34l8 12 9-11" fill="none" stroke="#5B0015" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><div style="display: flex; align-items: flex-end; gap: 6px">
+
+<div class="hand" style="font-size: 26px; transform: rotate(-3deg); padding-bottom: 30px">Наведи на потрібну вкладку</div>
+</div>
+</div>
+<div style="display: flex; gap: 6px; align-items: flex-end; overflow-x: auto; padding-left: 16px">
+<sc-for list="{{fTabs}}" as="t" hint-placeholder-count="3">
+<button type="button" class="tab" onMouseEnter="{{t.pick}}" onClick="{{t.pick}}" onFocus="{{t.pick}}" style="background: {{t.bg}}; color: {{t.fg}}; min-height: {{t.h}}px">
+{{t.label}}
+</button>
+</sc-for>
+</div>
+<div style="background: {{fCur.bg}}; border-radius: 0 20px 20px 20px; padding: 32px 28px 36px; box-shadow: 0 6px 0 rgba(91,0,21,.12); transition: background .2s">
+<div style="position: relative; background: #FFFFFF; border: 1.5px solid #5B0015; padding: 40px 40px 36px; transform: rotate(-.8deg); box-shadow: 6px 6px 0 rgba(91,0,21,.12)">
+<svg width="34" height="70" viewBox="0 0 34 70" style="position: absolute; top: -22px; right: 32px" aria-hidden="true"><path d="M10 60V14a7 7 0 0 1 14 0v42a11 11 0 0 1-22 0V20" fill="none" stroke="#8FA8C8" stroke-width="3.5" stroke-linecap="round"></path></svg>
+<div class="serif" style="text-align: center; font-size: 52px; font-weight: 700; font-style: italic; line-height: 1.1">{{fCur.name}}</div>
+<div style="height: 4px; border-top: 1px solid #5B0015; border-bottom: 1px solid #5B0015; margin: 16px 0 24px"></div>
+<div style="text-align: center; max-width: 620px; margin: 0 auto">
+<div style="font-size: 15px; font-weight: 700; letter-spacing: .06em">{{fCur.sub}}</div>
+<div style="font-size: 16px; line-height: 1.7; margin-top: 10px">{{fCur.desc}}</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 36px; margin-top: 32px">
+<div style="flex: 1 1 300px; min-width: 0">
+<div class="hand" style="font-size: 26px; margin-bottom: 12px">Це точно для тебе, якщо…</div>
+<sc-for list="{{fCur.for}}" as="x" hint-placeholder-count="4">
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.55; margin-bottom: 10px"><span style="flex: none; width: 20px; height: 20px; border: 1.5px solid #5B0015; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; margin-top: 1px">✓</span><span>{{x}}</span></div>
+</sc-for>
+</div>
+<div style="flex: 1 1 320px; min-width: 0">
+<div class="hand" style="font-size: 26px; margin-bottom: 12px">Що ти отримуєш</div>
+<sc-for list="{{fCur.get}}" as="x" hint-placeholder-count="4">
+<div style="font-size: 15px; line-height: 1.6; margin-bottom: 12px"><b style="background: linear-gradient(transparent 52%, #C6DDFF 52%); padding: 0 3px">{{x.b}}</b> {{x.t}}</div>
+</sc-for>
+</div>
+</div>
+<div style="margin-top: 28px"><a href="#trial" class="btn">Спробувати цей формат</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="reviews" class="paper">
+<div style="max-width: 1120px; margin: 0 auto; padding: 88px 24px">
+
+<h2 class="serif" style="margin: 4px 0 36px; font-size: 52px; line-height: 1.05; font-weight: 700">Відгуки наших студенток</h2>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; margin: -20px 0 16px">
+<div style="display: flex; align-items: center; gap: 8px">
+<div class="hand" style="font-size: 26px; transform: rotate(-3deg); padding-bottom: 22px">Гортай сторінки</div>
+<svg width="80" height="50" viewBox="0 0 80 50" aria-hidden="true"><path d="M4 8C30 0 60 10 70 38" fill="none" stroke="#5B0015" stroke-width="2" stroke-linecap="round"></path><path d="M58 32l12 8 5-13" fill="none" stroke="#5B0015" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+<div style="display: flex; gap: 10px"><button type="button" aria-label="Попередні відгуки" onClick="{{revPrev}}" style="width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid #5B0015; background: #FFFFFF; color: #5B0015; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l-6 6 6 6"></path></svg></button><button type="button" aria-label="Наступні відгуки" onClick="{{revNext}}" style="width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid #5B0015; background: #FFFFFF; color: #5B0015; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4l6 6-6 6"></path></svg></button></div>
+</div>
+<div ref="{{setTrack}}" style="display: flex; gap: 28px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 20px 6px 28px; align-items: flex-start; scrollbar-width: thin">
+<sc-for list="{{reviews}}" as="r" hint-placeholder-count="3">
+<div style="flex: 0 0 320px; scroll-snap-align: start; position: relative; background: #FFFFFF; padding: 22px 14px 16px; transform: rotate({{r.rot}}deg); box-shadow: 3px 4px 0 rgba(91,0,21,.18)">
+<div class="tape" style="top: -14px; left: 24px; transform: rotate(-4deg)" aria-hidden="true"></div>
+<img src="{{r.src}}" alt="{{r.alt}}" style="display: block; width: 100%; height: auto">
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="background: #F7F2E0; position: relative">
+<div class="hand" aria-hidden="true" style="position: absolute; left: 50%; top: -22px; transform: translateX(-50%) rotate(-2deg); z-index: 2; background: rgba(198,221,255,.92); padding: 8px 34px; font-size: 24px; white-space: nowrap; box-shadow: 0 2px 0 rgba(91,0,21,.08)">далі — твій крок ✦</div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 88px 24px; position: relative">
+
+<h2 class="serif" style="margin: 4px 0 36px; font-size: 52px; line-height: 1.05; font-weight: 700">Як почати в січні</h2>
+<div class="steps" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; position: relative">
+<div class="vline" aria-hidden="true"></div>
+<img class="vbfly" src="48062955a97733f5de325d669fac9e58.png" alt="">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+<div style="background: #FFFFFF; border: 1.5px solid #5B0015; border-radius: 14px; padding: 24px; position: relative">
+<span class="vdot" aria-hidden="true"></span>
+<div class="serif" style="width: 48px; height: 48px; border-radius: 50%; background: #C6DDFF; display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: 700">{{s.n}}</div>
+<div class="serif" style="font-size: 24px; font-weight: 700; margin: 14px 0 6px">{{s.t}}</div>
+<div style="font-size: 14px; line-height: 1.6">{{s.d}}</div>
+</div>
+</sc-for>
+</div>
+<div class="wave" style="position: relative; height: 90px; margin-top: 28px" aria-hidden="true">
+<svg viewBox="0 0 1000 90" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 90px"><path d="M0 15.0 L5 15.2 L10 15.9 L15 17.1 L20 18.7 L25 20.7 L30 23.1 L35 25.9 L40 28.9 L45 32.2 L50 35.7 L55 39.4 L60 43.1 L65 46.9 L70 50.6 L75 54.3 L80 57.8 L85 61.1 L90 64.1 L95 66.9 L100 69.3 L105 71.3 L110 72.9 L115 74.1 L120 74.8 L125 75.0 L130 74.8 L135 74.1 L140 72.9 L145 71.3 L150 69.3 L155 66.9 L160 64.1 L165 61.1 L170 57.8 L175 54.3 L180 50.6 L185 46.9 L190 43.1 L195 39.4 L200 35.7 L205 32.2 L210 28.9 L215 25.9 L220 23.1 L225 20.7 L230 18.7 L235 17.1 L240 15.9 L245 15.2 L250 15.0 L255 15.2 L260 15.9 L265 17.1 L270 18.7 L275 20.7 L280 23.1 L285 25.9 L290 28.9 L295 32.2 L300 35.7 L305 39.4 L310 43.1 L315 46.9 L320 50.6 L325 54.3 L330 57.8 L335 61.1 L340 64.1 L345 66.9 L350 69.3 L355 71.3 L360 72.9 L365 74.1 L370 74.8 L375 75.0 L380 74.8 L385 74.1 L390 72.9 L395 71.3 L400 69.3 L405 66.9 L410 64.1 L415 61.1 L420 57.8 L425 54.3 L430 50.6 L435 46.9 L440 43.1 L445 39.4 L450 35.7 L455 32.2 L460 28.9 L465 25.9 L470 23.1 L475 20.7 L480 18.7 L485 17.1 L490 15.9 L495 15.2 L500 15.0 L505 15.2 L510 15.9 L515 17.1 L520 18.7 L525 20.7 L530 23.1 L535 25.9 L540 28.9 L545 32.2 L550 35.7 L555 39.4 L560 43.1 L565 46.9 L570 50.6 L575 54.3 L580 57.8 L585 61.1 L590 64.1 L595 66.9 L600 69.3 L605 71.3 L610 72.9 L615 74.1 L620 74.8 L625 75.0 L630 74.8 L635 74.1 L640 72.9 L645 71.3 L650 69.3 L655 66.9 L660 64.1 L665 61.1 L670 57.8 L675 54.3 L680 50.6 L685 46.9 L690 43.1 L695 39.4 L700 35.7 L705 32.2 L710 28.9 L715 25.9 L720 23.1 L725 20.7 L730 18.7 L735 17.1 L740 15.9 L745 15.2 L750 15.0 L755 15.2 L760 15.9 L765 17.1 L770 18.7 L775 20.7 L780 23.1 L785 25.9 L790 28.9 L795 32.2 L800 35.7 L805 39.4 L810 43.1 L815 46.9 L820 50.6 L825 54.3 L830 57.8 L835 61.1 L840 64.1 L845 66.9 L850 69.3 L855 71.3 L860 72.9 L865 74.1 L870 74.8 L875 75.0 L880 74.8 L885 74.1 L890 72.9 L895 71.3 L900 69.3 L905 66.9 L910 64.1 L915 61.1 L920 57.8 L925 54.3 L930 50.6 L935 46.9 L940 43.1 L945 39.4 L950 35.7" fill="none" stroke="#5B0015" stroke-width="2" stroke-dasharray="6 8" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg>
+<span style="position: absolute; left: calc((100% - 72px) * 0.125 + 0px - 8px); top: 67px; width: 16px; height: 16px; border-radius: 50%; background: #5B0015; box-shadow: 0 0 0 4px #F7F2E0"></span><span style="position: absolute; left: calc((100% - 72px) * 0.375 + 24px - 8px); top: 67px; width: 16px; height: 16px; border-radius: 50%; background: #5B0015; box-shadow: 0 0 0 4px #F7F2E0"></span><span style="position: absolute; left: calc((100% - 72px) * 0.625 + 48px - 8px); top: 67px; width: 16px; height: 16px; border-radius: 50%; background: #5B0015; box-shadow: 0 0 0 4px #F7F2E0"></span><span style="position: absolute; left: calc((100% - 72px) * 0.875 + 72px - 8px); top: 67px; width: 16px; height: 16px; border-radius: 50%; background: #5B0015; box-shadow: 0 0 0 4px #F7F2E0"></span>
+<img src="48062955a97733f5de325d669fac9e58.png" alt="" style="position: absolute; left: calc((100% - 72px) * 0.125 - 39px); top: 44px; width: 78px; height: 61px; transform: rotate(14deg); z-index: 1">
+</div>
+<div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center"><a href="#trial" class="btn">Обрати час для пробного</a></div>
+</div>
+</section>
+
+<section id="prices" style="background-color: #ffffff">
+<div style="max-width: 760px; margin: 0 auto; padding: 88px 24px">
+<h2 class="serif" style="margin: 0 0 8px; font-size: 52px; line-height: 1.05; font-weight: 700">Обирай свій ритм</h2>
+<div style="display: flex; justify-content: flex-end; margin: -8px 0 2px; padding-right: 8px">
+<div style="display: flex; align-items: flex-end; gap: 6px">
+<svg width="90" height="58" viewBox="0 0 90 58" aria-hidden="true"><path d="M86 10C60 0 22 4 12 44" fill="none" stroke="#5B0015" stroke-width="2" stroke-linecap="round"></path><path d="M4 34l8 12 9-11" fill="none" stroke="#5B0015" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<div class="hand" style="font-size: 26px; transform: rotate(-3deg); padding-bottom: 30px">Наведи на потрібну вкладку</div>
+</div>
+</div>
+<div style="display: flex; gap: 6px; align-items: flex-end; overflow-x: auto; padding-left: 16px">
+<sc-for list="{{pTabs}}" as="t" hint-placeholder-count="4">
+<button type="button" class="tab" onMouseEnter="{{t.pick}}" onClick="{{t.pick}}" onFocus="{{t.pick}}" style="background: {{t.bg}}; color: {{t.fg}}; min-height: {{t.h}}px">
+{{t.label}}
+</button>
+</sc-for>
+</div>
+<div style="background: {{pCur.bg}}; border: 1.5px solid #5B0015; border-radius: 0 20px 20px 20px; padding: 40px 28px 36px; transition: background .2s; text-align: center">
+<div class="serif" style="font-size: 56px; font-weight: 700; font-style: italic; line-height: 1.05; color: {{pCur.fg}}">{{pCur.name}}</div>
+<div style="display: inline-flex; align-items: center; min-height: 48px; margin-top: 16px; padding: 0 28px; border-radius: 999px; color: {{pCur.btnFg}}; font-size: 14px; font-weight: 700; background-color: {{pCur.btn}}">{{pCur.pill}}</div>
+<div style="margin: 28px 0 0; background: #F7F2E0; border: 1.5px solid #5B0015; border-radius: 18px; padding: 12px; text-align: left">
+<sc-if value="{{pNotClub}}" hint-placeholder-val="{{ true }}">
+<div style="display: grid; grid-template-columns: 1.3fr 1fr 1fr; background: #5B0015; color: #FFFFFF; border-radius: 10px; padding: 14px 16px; font-size: 12px; font-weight: 600"><span>абонемент</span><span style="text-align: center">грн / заняття</span><span style="text-align: center">грн / місяць</span></div>
+<sc-for list="{{pCur.rows}}" as="r" hint-placeholder-count="4">
+<div style="display: grid; grid-template-columns: 1.3fr 1fr 1fr; padding: 14px 16px; border-bottom: 1px solid #C6DDFF; font-size: 18px; font-weight: 700"><span>{{r.a}}</span><span style="text-align: center">{{r.p}}</span><span style="text-align: center">{{r.m}}</span></div>
+</sc-for>
+</sc-if>
+<sc-if value="{{pClub}}" hint-placeholder-val="{{ false }}">
+<div style="background: #5B0015; color: #FFFFFF; border-radius: 10px; padding: 14px 16px; font-size: 13px; font-weight: 600; text-align: center">Разовий політ · грн / заняття</div>
+<div style="display: grid; grid-template-columns: 1fr 1fr; text-align: center; padding: 18px 8px 8px">
+<div><div style="font-size: 14px">для всіх</div><div class="serif" style="font-size: 48px; font-weight: 700">350</div></div>
+<div><div style="font-size: 14px">студентки twinna</div><div class="serif" style="font-size: 48px; font-weight: 700">250</div></div>
+</div>
+</sc-if>
+</div>
+<div style="font-size: 14px; line-height: 1.6; margin: 16px auto 0; max-width: 380px; color: {{pCur.fg}}; width: 297px">{{pCur.for}}</div>
+<div style="margin-top: 28px"><a href="#trial" class="btn" style="background-color: {{pCur.btn}}; color: {{pCur.btnFg}}">Почати з пробного</a></div>
+</div>
+</div>
+</section>
+
+<section id="trial" style="background: #5B0015; position: relative">
+<svg viewBox="0 0 1200 16" preserveAspectRatio="none" style="position: absolute; left: 0; top: -15px; width: 100%; height: 16px; z-index: 2" aria-hidden="true"><path d="M0 16 L0 4.8 L15.558232736859225 6.0 L27.523708429054345 11.3 L53.413351976329764 7.1 L71.15470647899008 2.9 L82.78970834696078 5.8 L97.02581861443566 11.1 L109.60883638285857 2.3 L134.8246055488538 7.8 L147.17024617123926 8.0 L157.60292603399395 7.8 L183.25894591749753 11.5 L204.39809449202235 4.9 L220.2652911602012 3.8 L242.61629769463372 7.9 L265.08117595604455 5.6 L278.6498427256955 10.9 L304.40865953514975 11.4 L327.3059168917204 11.0 L349.14388521773185 4.5 L367.4261048056279 5.9 L377.88978721748975 2.3 L392.3604838422742 4.9 L413.44083490947617 12.5 L430.5964777537437 12.3 L456.4050866849895 12.5 L472.2392608507794 4.4 L485.868794078471 4.2 L499.13876789089056 8.9 L523.5437012970364 11.2 L541.2152761172209 9.2 L564.0095760348155 2.9 L584.5789464380938 12.0 L607.0957925836632 10.3 L624.7443164971672 4.0 L647.3704833934917 5.7 L670.1836604958387 12.7 L686.5170764169499 6.4 L711.6658285203881 10.0 L724.3858870799385 3.4 L736.8042982860424 12.0 L759.7083299985575 3.6 L782.9324976549636 12.8 L803.44879033874 5.9 L822.2273510425284 3.4 L832.4552380530262 12.7 L852.8500327678074 7.8 L877.7880296487263 6.8 L901.7359164965567 11.1 L915.1125938938071 4.8 L929.8000603365306 4.6 L949.183055027186 4.9 L965.8872558712587 3.4 L990.4475287723076 5.9 L1007.7781045558553 8.4 L1032.246852948528 6.6 L1056.9303902980105 7.5 L1075.4395896969854 7.8 L1085.7388675834723 6.8 L1098.6685937798275 2.0 L1121.455320987703 3.9 L1139.0312079070943 10.0 L1157.9348179055298 5.6 L1176.2283973087783 8.1 L1198.7767569146258 3.2 L1200 8 L1200 16 Z" fill="#5B0015"></path></svg>
+<div class="trialgrid" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px">
+<div class="tg-text" style="min-width: 0; color: #FFFFFF">
+<div class="hand" style="font-size: 26px; color: #C6DDFF">остання сторінка 2026…</div>
+<h2 class="serif" style="margin: 6px 0 18px; font-size: 58px; line-height: 1.02; font-weight: 700">Нехай 2027 стане роком, коли ти заговориш</h2>
+<p style="font-size: 17px; line-height: 1.65; margin: 0">Залиш заявку зараз: проведемо пробне заняття, допоможемо обрати формат і погодимо дату старту твого польоту в січні.</p>
+</div>
+<div class="tg-alt" style="min-width: 0; color: #FFFFFF">
+<p style="font-size: 16px; line-height: 1.6; margin: 0">Або пиши <b>«МЕТЕЛИК»</b> в direct</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px">
+<a href="https://t.me/twinna_school" class="btn2" style="border-color: #FFFFFF; color: #FFFFFF">Написати в Telegram</a>
+<a href="https://ig.me/m/twinna.school" class="btn2" style="border-color: #FFFFFF; color: #FFFFFF">Написати в Instagram</a>
+</div>
+</div>
+<div class="paper tg-form" style="min-width: 0; border-radius: 14px; padding: 32px; box-shadow: 8px 10px 0 #C6DDFF; transform: rotate(1deg)">
+<sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
+<div class="serif" style="font-size: 34px; font-weight: 700; font-style: italic; line-height: 1.1">Міні-анкета</div>
+<div style="font-size: 13px; margin: 4px 0 20px">Займе хвилину, а нам допоможе підібрати тічерку та розклад</div>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 13px">Ім'я<input type="text" name="name" autocomplete="name" required placeholder="What's your name?" style="min-height: 52px; border: 1.5px solid #5B0015; border-radius: 999px; padding: 0 20px; font-size: 15px; background: #fff; font-family: 'Montserrat', sans-serif; color: #5B0015; width: 100%; box-sizing: border-box"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 13px">Telegram або телефон<input type="text" name="contact" autocomplete="tel" required placeholder="@nickname або +380…" style="min-height: 52px; border: 1.5px solid #5B0015; border-radius: 999px; padding: 0 20px; font-size: 15px; background: #fff; font-family: 'Montserrat', sans-serif; color: #5B0015; width: 100%; box-sizing: border-box"></label>
+<fieldset style="border: 0; padding: 0; margin: 0">
+<legend style="font-weight: 600; font-size: 13px; padding: 0; margin-bottom: 8px">Твій приблизний рівень</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{qLvl}}" as="c" hint-placeholder-count="6">
+<button type="button" onClick="{{c.pick}}" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #5B0015; background: {{c.bg}}; color: {{c.fg}}; font-family: 'Montserrat', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer">{{c.label}}</button>
+</sc-for>
+</div>
+</fieldset>
+<fieldset style="border: 0; padding: 0; margin: 0">
+<legend style="font-weight: 600; font-size: 13px; padding: 0; margin-bottom: 8px">Обери свій формат</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{qFmt}}" as="c" hint-placeholder-count="5">
+<button type="button" onClick="{{c.pick}}" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #5B0015; background: {{c.bg}}; color: {{c.fg}}; font-family: 'Montserrat', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer">{{c.label}}</button>
+</sc-for>
+</div>
+</fieldset>
+<fieldset style="border: 0; padding: 0; margin: 0">
+<legend style="font-weight: 600; font-size: 13px; padding: 0; margin-bottom: 8px">Дні та час, які до вподоби</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{qDays}}" as="c" hint-placeholder-count="7">
+<button type="button" onClick="{{c.pick}}" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #5B0015; background: {{c.bg}}; color: {{c.fg}}; font-family: 'Montserrat', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer">{{c.label}}</button>
+</sc-for>
+</div>
+</fieldset>
+<fieldset style="border: 0; padding: 0; margin: -8px 0 0">
+<legend style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Зручний час</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{qTime}}" as="c" hint-placeholder-count="3">
+<button type="button" onClick="{{c.pick}}" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #5B0015; background: {{c.bg}}; color: {{c.fg}}; font-family: 'Montserrat', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer">{{c.label}}</button>
+</sc-for>
+</div>
+</fieldset>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<sc-if value="{{formErr}}"><div role="alert" style="color:#B00020;font-size:13px;font-weight:600">{{formErr}}</div></sc-if>
+<button type="button" class="btn" onClick="{{send}}" style="border: 0; cursor: pointer; margin-top: 4px; font-family: 'Montserrat', sans-serif">Записатися на безкоштовне пробне</button>
+</div>
+</sc-if>
+<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
+<div style="text-align: center; padding: 40px 0">
+<div class="serif" style="font-size: 42px; font-weight: 700">Дякуємо!</div>
+<div class="hand" style="font-size: 24px; margin-top: 8px">Ми напишемо тобі найближчим часом ♡</div>
+</div>
+</sc-if>
+</div>
+</div>
+</section>
+
+
+
+<a href="#trial" class="btn mcta">Записатися на пробне</a><footer style="background: #3A000D; color: #F7F2E0; height: 98px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 40px 24px 96px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center">
+<div class="serif" style="font-size: 36px; font-weight: 700">twinna.school</div>
+<div style="display: flex; gap: 24px; font-size: 14px">
+<a href="https://instagram.com/twinna.school" style="color: #C6DDFF; display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>Instagram</a>
+<a href="https://t.me/twinna_school" style="color: #C6DDFF; display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 4.2 2.9 11.4c-1 .4-1 1.6 0 1.9l4.7 1.5 1.8 5.6c.2.7 1.1.9 1.6.4l2.6-2.4 4.9 3.6c.6.4 1.4.1 1.6-.6L23 5.4c.2-.9-.7-1.6-1.5-1.2zM9.6 14.4l8.6-7.6-6.9 8.9-.3 3.1-1.4-4.4z"></path></svg>Telegram</a>
+</div>
+</div>
+</footer>
+</div>
+</template>
+<script>
+const LEAD_ENDPOINT = "https://script.google.com/macros/s/AKfycbwixM0Nwb-AaVcuixIU67LYE_nAJMKN_nN6aKLifocRBpoTZKsnIKK5SUxfVAThDd1aeA/exec";
+const DEFAULT_PROPS = {"soloBg": "#E3EEFF", "soloText": "#5B0015", "soloBtn": "#5B0015", "soloBtnText": "#FFFFFF", "pairBg": "#5B0015", "pairText": "#FFFFFF", "pairBtn": "#C6DDFF", "pairBtnText": "#5B0015", "careerBg": "#C6DDFF", "careerText": "#5B0015", "careerBtn": "#5B0015", "careerBtnText": "#FFFFFF"};
+</script>
+<script src="app.js"></script>
+<script>
+
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { fmt: 0, price: 0, faq: -1, sent: false, qf: null, ql: null, qr: null, qd: [], qt: [], menuOpen: false }; }
+  renderVals() {
+    const s = this.state;
+    const W = '#FFFFFF', B = '#5B0015', L = '#C6DDFF', LL = '#E3EEFF', BG = '#F7F2E0', CB = '#E9D9B0';
+    const formats = [
+      { label: '01 · SOLO', ico: 2, bg: LL, fg: B, name: 'Solo flight', sub: 'ТВІЙ ОСОБИСТИЙ РИТМ', desc: 'Індивідуальні заняття з тічеркою, де вся увага зосереджена на тобі, твоєму темпі, цілях та інтересах.',
+        for: ['маєш непередбачуваний графік і цінуєш гнучкість', 'соромишся говорити при інших і хочеш спершу впевненості', 'маєш конкретну ціль: переїзд чи подорож'],
+        get: [{ b: '100% уваги тічерки', t: '— ти говориш більшу частину заняття' }, { b: 'програму під твоє життя', t: '— слова й теми з твоєї роботи, хобі та планів' }, { b: 'свій темп', t: '— не підлаштовуєшся під інших' }, { b: 'гнучкий графік', t: '— обираєш дні й час, які зручні саме тобі' }] },
+      { label: '02 · PAIR', ico: 3, bg: B, fg: W, name: 'Pair flight', sub: 'ПОЛІТ УДВОХ', desc: 'Вивчай англійську разом із подругою або знайди buddy серед наших студенток.',
+        for: ['тобі легше тримати ритм, коли поруч хтось є', 'хочеш більше говорити, але без стресу великої групи', 'шукаєш вигідніший варіант без втрати якості'],
+        get: [{ b: 'більше живої практики', t: '— діалоги й обговорення в парі' }, { b: 'мотивацію одна одної', t: '— складніше пропустити, коли на тебе чекають' }, { b: 'однаковий рівень', t: '— підбираємо пару так, щоб було комфортно обом' }, { b: 'нижчу ціну за заняття', t: '— платиш лише за себе' }] },
+      { label: '03 · CAREER', ico: 4, bg: L, fg: B, name: 'Career flight', sub: 'ПОЛІТ ДО ПРОФЕСІЙНИХ ЦІЛЕЙ', desc: 'Для роботи, кар\u2019єрного розвитку та міжнародних можливостей. Навчаємося на матеріалах саме з твоєї професійної сфери.',
+        for: ['готуєшся до співбесіди чи нової посади', 'працюєш з іноземними клієнтами або командою', 'хочеш вийти на міжнародний ринок'],
+        get: [{ b: 'матеріали з твоєї сфери', t: '— листи, дзвінки й презентації, які ти справді проводиш' }, { b: 'professional vocabulary', t: '— лексика саме твоєї професії' }, { b: 'підготовку до співбесід', t: '— відпрацьовуємо питання й відповіді' }, { b: 'розбір твоїх задач', t: '— приносиш запит із роботи, і ми працюємо з ним на занятті' }] }
+    ];
+    const rows = (a, b) => [
+      { a: '4 заняття', p: a, m: a * 4 }, { a: '6 занять', p: a, m: a * 6 },
+      { a: '8 занять', p: b, m: b * 8 }, { a: '12 занять', p: b, m: b * 12 }
+    ];
+    const prices = [
+      { label: '01 · SOLO', ico: 2, bg: LL, fg: B, name: 'Solo flight', rows: rows(650, 600), pill: '50 хв • 1:1 з тічеркою', for: 'для тих, хто хоче обирати свій ритм і програму під своє життя та інтереси' },
+      { label: '02 · PAIR', ico: 3, bg: B, fg: W, name: 'Pair flight', rows: rows(500, 450), pill: '60 хв • ціна з кожної', for: 'для тих, хто хоче вчитися разом, більше говорити і мотивувати одна одну' },
+      { label: '03 · CAREER', ico: 4, bg: L, fg: B, name: 'Career flight', rows: rows(750, 700), pill: '50 хв • для кар’єрного розвитку', for: 'для тих, кому англійська потрібна точково в якійсь сфері' },
+    ];
+    const P = this.props;
+    const C = ['solo', 'pair', 'career'].map((k, i) => {
+      const d = [[LL, B, B, W], [B, W, L, B], [L, B, B, W]][i];
+      return { bg: P[k + 'Bg'] ?? d[0], fg: P[k + 'Text'] ?? d[1], btn: P[k + 'Btn'] ?? d[2], btnFg: P[k + 'BtnText'] ?? d[3] };
+    });
+    const tabs = (list, cur, key) => list.map((x, i) => {
+      const on = i === cur;
+      return { ...x, ...C[i], active: on, h: on ? 56 : 44, i1: !on && x.ico === 1, i2: !on && x.ico === 2, i3: !on && x.ico === 3, i4: !on && x.ico === 4, i5: !on && x.ico === 5, pick: () => this.setState({ [key]: i }) };
+    });
+    const fTabs = tabs(formats, s.fmt, 'fmt');
+    const pTabs = tabs(prices, s.price, 'price');
+    const pCur = pTabs[s.price];
+    const chip = (label, on, pick) => ({ label, pick, bg: on ? '#5B0015' : '#FFFFFF', fg: on ? '#FFFFFF' : '#5B0015' });
+    const one = (xs, k) => xs.map((x) => chip(x, s[k] === x, () => this.setState({ [k]: s[k] === x ? null : x })));
+    const many = (xs, k) => xs.map((x) => chip(x, s[k].includes(x), () => this.setState({ [k]: s[k].includes(x) ? s[k].filter((y) => y !== x) : [...s[k], x] })));
+    const faqList = [
+      { q: 'Коли починається навчання?', a: 'У січні. Точну дату першого заняття погоджуємо під час запису.' },
+      { q: 'Який рівень потрібен, щоб почати?', a: 'Будь-який. Рівень визначимо на пробному занятті й підберемо програму.' },
+      { q: 'Як зрозуміти, який формат мені підходить?', a: 'Розкажи про свою ціль на пробному, і тічерка порадить формат та абонемент.' },
+      { q: 'Що якщо я пропущу заняття?', a: 'Заняття можна перенести, якщо попередити заздалегідь [за N год]. Скасування без перенесення можливе лише у форс-мажорі: 1 на абонемент (2 у пакеті на 12 занять). Усі інші заняття треба використати в межах терміну абонемента.' },
+      { q: 'Як оплачувати?', a: '[Спосіб оплати: картка / рахунок]. Абонемент оплачується перед першим заняттям.' },
+      { q: 'Чи можна заморозити абонемент?', a: '[Умови заморожування з правил абонемента]' }
+    ];
+    return {
+      lesson: [
+        { n: '1', t: 'Warm-up', d: 'Розігріваємося і говоримо про твій тиждень.' },
+        { n: '2', t: 'Нове', d: 'Лексика або граматика: у twinna це окремі заняття, щоб нічого не змішувалось.' },
+        { n: '3', t: 'Практика', d: 'Вправи, ігри та завдання на дошці Miro.' },
+        { n: '4', t: 'Speaking', d: 'Говоримо про твоє життя з новими словами. Так на кожному занятті.' }
+      ],
+      between: [
+        { t: 'Дошка Miro', d: 'з усіма матеріалами залишається з тобою після заняття.' },
+        { t: 'Заняття-повторення', d: 'допомагають закріпити вивчене і скласти все в систему.' },
+        { t: 'Telegram-спільнота', d: 'зі словом дня, вікторинами та розборами статей і відео.' }
+      ],
+      fTabs, fCur: fTabs[s.fmt], 
+      pTabs, pCur, pClub: !!pCur.club, pNotClub: !pCur.club,
+      steps: [
+        { n: '1', t: 'Залишаєш заявку', d: 'Вже зараз заповнюєш анкету про себе' },
+        { n: '2', t: 'Пробне заняття 30 хв', d: 'Знайомимося, визначаємо рівень і твої інтереси, говоримо англійською.' },
+        { n: '3', t: 'Обираємо ритм', d: 'Погоджуємо формат і день першого польоту в січні.' },
+        { n: '4', t: 'Старт у січні', d: 'Перший запис у твоєму щоденнику англійської у 2027 на зустріч цілі' }
+      ],
+      reviews: [{ src: '63745814df0283a13dd6b29bc7d8175c.png', alt: 'Відгук студентки: Мені теж дуже сподобався урок, було цікаво й комфортно працювати', rot: -1.2 }, { src: 'd139c177a52295cbfc22012a9b732405.png', alt: 'Відгук студентки: Мені дуже сподобалося заняття: є структура, усе легко сприймати', rot: 1 }, { src: '27bc6664c6c82d845773838280ea1b98.png', alt: 'Відгук студентки: Дякую за терпіння, пояснення та поради. Хочу продовжити навчання', rot: -0.6 }, { src: '81d28974e75680308f43b40728a85c3a.png', alt: 'Відгук студентки: Мені все дуже сподобалось, однозначно хочу продовжувати навчання', rot: 1.4 }, { src: 'fe209046f134493713d4e03777c31886.png', alt: 'Відгук студентки: Заняття завжди цікаві, різноманітні й проходять дуже легко', rot: -1 }, { src: 'ba1a69e78673b3a55665824d1ab53eab.png', alt: 'Відгук студентки: Анна чудова! У вас дуже цікавий та корисний контент', rot: 0.8 }, { src: '982e80d8502714c041623c5c4dbf9897.png', alt: 'Відгук студентки: Сьогодні було дуже класне заняття! Було весело і цікаво', rot: -1.4 }, { src: 'dddee5f32fdcbabc8bae4d3709b4e425.png', alt: 'Відгук студентки: Мені подобається легкість спілкування, все зрозуміло', rot: 1.1 }],
+      setTrack: (el) => { this.track = el; },
+      revPrev: () => { if (this.track) this.track.scrollBy({ left: -348, behavior: 'smooth' }); },
+      revNext: () => { if (this.track) this.track.scrollBy({ left: 348, behavior: 'smooth' }); },
+      faq: faqList.map((x, i) => ({ ...x, open: s.faq === i, sign: s.faq === i ? '−' : '+', toggle: () => this.setState({ faq: s.faq === i ? -1 : i }) })),
+      sent: s.sent, notSent: !s.sent, send: () => this.setState({ sent: true }),
+      menuOpen: s.menuOpen, toggleMenu: () => this.setState({ menuOpen: !s.menuOpen }), closeMenu: () => this.setState({ menuOpen: false }),
+      qFmt: one(['Solo', 'Pair', 'Career', 'Ще не знаю'], 'qf'),
+      qLvl: one(['Нульовий', 'Початковий', 'Середній', 'Просунутий'], 'ql'),
+      qRh: one(['1 раз на тиждень', '2 рази', '3 рази'], 'qr'),
+      qDays: many(['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Нд'], 'qd'),
+      qTime: many(['ранок', 'день', 'вечір'], 'qt')
+    };
+  }
+}
+
+mount(Component);
+</script>
+</body>
+</html>
